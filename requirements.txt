@@ -1,0 +1,11 @@
+# Deep learning y computación numérica
+torch
+numpy
+
+# Entrenamiento y visualización
+matplotlib
+tqdm
+pygame-ce
+
+# Pruebas
+pytest

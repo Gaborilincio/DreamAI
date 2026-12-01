@@ -1,0 +1,82 @@
+{
+  "version": "v3",
+  "seed": 42,
+  "maps": 500,
+  "train_maps": 400,
+  "validation_maps": 100,
+  "experiences_per_map": 100,
+  "epochs": 50,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "best_validation_loss": 0.5671575498580933,
+  "best_epoch": 33,
+  "position_weight": 1.0,
+  "validation_metrics": {
+    "position_accuracy": 0.8188,
+    "movement_accuracy": 0.8188,
+    "valid_movement_accuracy": 0.8697534102833159,
+    "movement_precision": [
+      0.6105882352941177,
+      0.8814016172506739,
+      0.8918918918918919,
+      0.8936282253817799,
+      0.893255443441317
+    ],
+    "movement_recall": [
+      0.6553030303030303,
+      0.8738642437199359,
+      0.8391281785158277,
+      0.8926880589163598,
+      0.8737662337662337
+    ],
+    "movement_f1": [
+      0.6321559074299634,
+      0.8776167471819646,
+      0.8647058823529411,
+      0.8931578947368422,
+      0.8834033613445379
+    ],
+    "out_of_map_rate": 0.001,
+    "action_incompatible_rate": 0.255,
+    "occupied_prediction_rate": 0.0809,
+    "obstacle_collision_accuracy": 0.26985559566787004,
+    "boundary_collision_accuracy": 0.9921135646687698,
+    "confusion_matrix": [
+      [
+        1557,
+        220,
+        196,
+        202,
+        201
+      ],
+      [
+        236,
+        1635,
+        0,
+        0,
+        0
+      ],
+      [
+        310,
+        0,
+        1617,
+        0,
+        0
+      ],
+      [
+        204,
+        0,
+        0,
+        1697,
+        0
+      ],
+      [
+        243,
+        0,
+        0,
+        0,
+        1682
+      ]
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "model": "v3_event",
+  "checkpoint": "C:\\Users\\Gabo\\Documents\\DreamAI\\models\\world_model_v3_event.pt",
+  "seed": 2027,
+  "maps_evaluated": 100,
+  "transitions_evaluated": 22000,
+  "event_accuracy": 0.8425454545454546,
+  "event_metrics": {
+    "boundary": {
+      "precision": 0.9939350695683197,
+      "recall": 0.9996411912450663,
+      "f1": 0.9967799642218247,
+      "support": 2787
+    },
+    "obstacle": {
+      "precision": 0.2744924977934687,
+      "recall": 0.2566006600660066,
+      "f1": 0.2652452025586354,
+      "support": 2424
+    },
+    "movement": {
+      "precision": 0.8915553951642007,
+      "recall": 0.8992356224217423,
+      "f1": 0.895379039565086,
+      "support": 16484
+    },
+    "goal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 305
+    }
+  },
+  "event_confusion_matrix": [
+    [
+      2786,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      622,
+      1802,
+      0
+    ],
+    [
+      17,
+      1644,
+      14823,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      305
+    ]
+  ],
+  "movement_confusion_matrix": [
+    [
+      3511,
+      414,
+      420,
+      408,
+      458
+    ],
+    [
+      560,
+      3651,
+      0,
+      0,
+      0
+    ],
+    [
+      470,
+      0,
+      3739,
+      0,
+      0
+    ],
+    [
+      563,
+      0,
+      0,
+      3623,
+      0
+    ],
+    [
+      475,
+      0,
+      0,
+      0,
+      3708
+    ]
+  ],
+  "movement_accuracy_by_event": {
+    "boundary": {
+      "accuracy": 0.9992823824901328,
+      "count": 2787
+    },
+    "obstacle": {
+      "accuracy": 0.2995049504950495,
+      "count": 2424
+    },
+    "movement": {
+      "accuracy": 0.8745450133462752,
+      "count": 16484
+    },
+    "goal": {
+      "accuracy": 1.0,
+      "count": 305
+    }
+  },
+  "predicted_collision_with_movement_rate": 0.05444860919313474,
+  "movement_to_occupied_rate": 0.10340417757749223,
+  "action_incompatible_rate": 0.12545498665372481,
+  "contradiction_rate": 0.13895454545454544,
+  "contradiction_breakdown": {
+    "movement_event": 1913,
+    "event_reward": 1420,
+    "event_done_goal": 0,
+    "predicted_goal_actual_event": 0
+  },
+  "definitions": {
+    "predicted_collision_with_movement_rate": "Predicciones de obstáculo o límite cuyo desplazamiento predicho no es quieto.",
+    "movement_to_occupied_rate": "Movimientos predichos que terminan sobre una casilla marcada como obstáculo.",
+    "action_incompatible_rate": "Movimientos predichos incompatibles con la acción, calculado solo sobre transiciones reales de movimiento libre.",
+    "contradiction_rate": "Porcentaje de muestras con al menos una contradicción entre movimiento, evento, recompensa o terminación."
+  }
+}

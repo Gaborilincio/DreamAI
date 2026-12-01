@@ -1,0 +1,32 @@
+{
+  "model_version": "v3_local_event",
+  "checkpoint": "C:\\Users\\Gabo\\Documents\\DreamAI\\models\\world_model_v3_local_event.pt",
+  "seed": 2028,
+  "planner": {
+    "horizon": 10,
+    "num_samples": 1024,
+    "gamma": 0.99,
+    "reward_clipping": true,
+    "visit_penalty": 0.3,
+    "imagined_loop_penalty": 0.1,
+    "warm_start": true,
+    "goal_consistency": true,
+    "collision_penalty": 1.0
+  },
+  "summary": {
+    "episodes": 1000,
+    "successes": 1000,
+    "failures": 0,
+    "success_rate": 1.0,
+    "averages": {
+      "steps": 6.284,
+      "total_reward": 9.6712,
+      "collisions": 0.068,
+      "repeated_visits": 0.095,
+      "planning_loops": 0.007,
+      "prediction_accuracy": 1.0,
+      "average_planning_latency_ms": 23.2133072
+    }
+  },
+  "episodes_csv": "experiments\\final_evaluation\\episodes.csv"
+}
